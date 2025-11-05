@@ -51,7 +51,6 @@ This project uses:
 - jupyter
 
 ## Author
-Ousmane MOMBO MOMBO
-
+Obounou Zolo Elvis
 ## Contributing
 Feel free to fork this repository and contribute by submitting pull requests.
